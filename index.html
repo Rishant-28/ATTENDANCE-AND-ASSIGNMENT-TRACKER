@@ -4808,5 +4808,13 @@ cardSync();
 if(typeof claude==='undefined'||!claude.use)setTimeout(window.onbMaybe,350);else setTimeout(window.onbMaybe,2600);
 })();
 </script>
+	<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js')
+      .catch(error => console.error('SW registration failed:', error));
+  });
+}
+	</script>
 </body>
 </html>
