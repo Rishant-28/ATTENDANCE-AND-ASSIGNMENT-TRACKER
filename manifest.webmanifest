@@ -1,4 +1,5 @@
 {
+ "id": "./",
  "name": "Attendance Planner",
  "short_name": "Planner",
  "description": "Attendance planner, assignments and files in one place",
@@ -8,6 +9,7 @@
  "orientation": "portrait",
  "background_color": "#0e1516",
  "theme_color": "#0f766e",
+ "categories": ["education", "productivity"],
  "icons": [
   {
    "src": "icon-192.png",
